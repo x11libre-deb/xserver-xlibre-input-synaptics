@@ -15,8 +15,8 @@ Build-Depends:
  xutils-dev,
  libxtst-dev,
 Standards-Version: 4.5.0
-Vcs-Git: https://github.com/xlibre-deb/xserver-xlibre-input-synaptics.git
-Vcs-Browser: https://github.com/xlibre-deb/xserver-xlibre-input-synaptics
+Vcs-Git: https://github.com/xlibre-debian/xserver-xlibre-input-synaptics.git
+Vcs-Browser: https://github.com/xlibre-debian/xserver-xlibre-input-synaptics
 Homepage: https://github.com/X11Libre
 
 Package: xserver-xlibre-input-synaptics
